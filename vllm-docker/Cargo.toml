@@ -1,0 +1,10 @@
+[package]
+name = "vllm-docker"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+vllm-core = { path = "../vllm-core" }
+vllm-config = { path = "../vllm-config" }
+thiserror.workspace = true

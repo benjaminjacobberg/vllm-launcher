@@ -1,0 +1,18 @@
+[package]
+name = "vllm-cli"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "vllm-launcher"
+path = "src/main.rs"
+
+[dependencies]
+vllm-core = { path = "../vllm-core" }
+vllm-config = { path = "../vllm-config" }
+vllm-model = { path = "../vllm-model" }
+vllm-docker = { path = "../vllm-docker" }
+vllm-ui = { path = "../vllm-ui" }
+clap.workspace = true
+anyhow.workspace = true

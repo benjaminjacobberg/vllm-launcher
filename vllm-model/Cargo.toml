@@ -1,0 +1,10 @@
+[package]
+name = "vllm-model"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+vllm-core = { path = "../vllm-core" }
+serde.workspace = true
+serde_yaml.workspace = true

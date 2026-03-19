@@ -1,0 +1,10 @@
+target/
+.git/
+.github/
+.vscode/
+*.md
+.env
+.env.*
+*.lock
+*.log
+.DS_Store

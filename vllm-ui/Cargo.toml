@@ -1,0 +1,9 @@
+[package]
+name = "vllm-ui"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[dependencies]
+vllm-core = { path = "../vllm-core" }
+crossterm.workspace = true
